@@ -1,6 +1,6 @@
 # Contact Us
 
-1. Author 1 contact info links to LinkedIn & Github
+1. Osvaldo Vasquez https://www.linkedin.com/in/azzy/ ;https://github.com/Azzyman99
 2. Author 2 contact info links to LinkedIn & Github
 3. Author 3 contact info links to LinkedIn & Github
 4. Gerson Barrientos - https://tinyurl.com/gErson62-LinkedIn; https://github.com/Barrientosgers
