@@ -6,3 +6,5 @@
 4. Author 4 contact info links to LinkedIn & Github
 5. Author 5 contact info links to LinkedIn & Github
 
+[Table of Contents](https://github.com/Barrientosgers/wiki-test1/wiki/Table-of-Contents)
+
