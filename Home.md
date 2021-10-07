@@ -1,4 +1,4 @@
-# Welcome to the IT115-wiki-assignment AI - Group 3
+# Welcome to Wiki Project Group 3: Artificial Intelligence
 
 ### Below is a brief summary of our subject
 
