@@ -2,7 +2,8 @@
 
 ### Below is a brief summary of our subject
 
--- Page 3 one-sentence summary: AI is an important part of social media efficiency by improving the lives of the users and the platforms themselves.
+--Page 3 one-sentence summary: AI is an important part of social media efficiency by improving the lives of the users and the platforms themselves.
+
 -- Page 4 one-sentence summary: AI and diversity are important because it ensures inclusion and prevents biased built system.
 
 [Table of Contents](https://github.com/Barrientosgers/wiki-test1/wiki/Table-of-Contents)
