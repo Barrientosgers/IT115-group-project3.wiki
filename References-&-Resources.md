@@ -15,10 +15,10 @@
 * resource 4 link
 * resource 5 link
 
-## page 4 subject
+## page 4: Artificial Intelligence and Diversity
 
-* resource 6 link
-* resource 7 link
+* [resource 6 link](https://www.forbes.com/sites/forbestechcouncil/2021/03/16/diversity-and-inclusion-in-ai/?sh=1e3271675823)
+* [resource 7 link](https://www.ibm.com/downloads/cas/2DZELQ4O)
 
 ## page 5 subject
 
