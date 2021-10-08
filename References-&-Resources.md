@@ -12,7 +12,7 @@
 
 ## page 3 AI Influence on Social Media
 
-* [resource 4 link]( https://medium.com/@the_manifest/16-examples-of-artificial-intelligence-ai-in-your-everyday-life-655b2e6a49de)
+* [resource 4 link](https://insights.daffodilsw.com/blog/how-instagram-uses-ai-to-enhance-the-user-experience)
 * [resource 5 link](https://socialmediaexplorer.com/content-sections/news-and-noise/the-impact-of-artificial-intelligence-on-social-media/)
 
 ## page 4: Artificial Intelligence and Diversity
