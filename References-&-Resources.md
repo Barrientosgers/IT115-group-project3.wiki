@@ -2,9 +2,10 @@
 
 ## page 1 subject
 
-* resource 1 link
-* resource 2 link
-
+* [resource  link](https://searchenterpriseai.techtarget.com/definition/AI-Artificial-Intelligence)
+* [resource  link](https://builtin.com/artificial-intelligence)
+* [resource  link](https://www.wgu.edu/blog/what-ai-technology-how-used2003.html#close)
+* [resource link] (https://www.linkedin.com/pulse/what-weak-narrow-ai-here-8-practical-examples-bernard-marr/)
 ## page 2 subject
 
 * resource 3 link
