@@ -11,10 +11,11 @@
 * resource 3 link
 * resource 4 link
 
-## page 3 AI Influence on Social Media
+## page 3 Artificial Intelligence Influence on Social Media
 
-* [resource 4 link](https://insights.daffodilsw.com/blog/how-instagram-uses-ai-to-enhance-the-user-experience)
-* [resource 5 link](https://socialmediaexplorer.com/content-sections/news-and-noise/the-impact-of-artificial-intelligence-on-social-media/)
+* [resource link](https://insights.daffodilsw.com/blog/how-instagram-uses-ai-to-enhance-the-user-experience)
+* [resource link](https://socialmediaexplorer.com/content-sections/news-and-noise/the-impact-of-artificial-intelligence-on-social-media/)
+* [resource link](https://www.adzooma.com/blog/how-artificial-intelligence-influences-social-media/)
 
 ## page 4: Artificial Intelligence and Diversity
 
