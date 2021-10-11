@@ -6,5 +6,5 @@
 4. [AI Influence on Social Media](https://github.com/Barrientosgers/IT115-group-project3/wiki/Page-3) - By: Jeremy Xaynakham
 5. [Artificial Intelligence and Diversity](https://github.com/Barrientosgers/IT115-group-project3/wiki/Page-4) - By: Gerson Barrientos
 6. Page 5 Title Goes Here - By: Author's Name
-7. Contact Information
+7. [Contact Information](https://github.com/Barrientosgers/IT115-group-project3/wiki/Contact-Information)
 8. References & Resources
