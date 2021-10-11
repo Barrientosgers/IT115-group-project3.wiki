@@ -2,7 +2,7 @@
 
 "Artificial Intelligence"
 
-	What is Artificial Intelligence and how is it used in everyday life. Artificial intelligence is the simulation of human intelligence done by machines. The use of A.I. focuses on three main cognitive skills of the human psyche: Learning, Reasoning, and Self Correction. Those learning aspects acquire data, find patterns, and make rules for how to use the information. Reasoning focuses on making the right choices for each desired outcome. Together those three form the main base for artificial intelligence. Then it can be put into four subfields of learning systems and theories. Such as Machine learning, Deep learning, Cognitive learning, and computer vision
+What is Artificial Intelligence and how is it used in everyday life. Artificial intelligence is the simulation of human intelligence done by machines. The use of A.I. focuses on three main cognitive skills of the human psyche: Learning, Reasoning, and Self Correction. Those learning aspects acquire data, find patterns, and make rules for how to use the information. Reasoning focuses on making the right choices for each desired outcome. Together those three form the main base for artificial intelligence. Then it can be put into four subfields of learning systems and theories. Such as Machine learning, Deep learning, Cognitive learning, and computer vision
 
 Subfields of A.I.
 -Machine learning
@@ -16,7 +16,7 @@ Subfields of A.I.
 -Computer vision
 enables computers and systems to derive meaningful information from digital images, videos and other visual inputs
 
-	A.I. is separated into two categories; weak and strong. They are not definitively set to one but there's a range for each on how much human interaction is needed for them two work. Weak A.I. is created to do a specific task, like voice activated assistants, such Siri, Cortana, Alexa. Those programs are able to answer questions or follow a command but can't work without human interaction. Every time you google or use other search engines your question or whatever is written is run through an algorithm to get you the best related searches for it. As technology advances robots will someday get a true mind of their own, but for now they are programmed to be able to do things like deliver food, hover or auto correct flight, or find packages and move around warehouses. 
+A.I. is separated into two categories; weak and strong. They are not definitively set to one but there's a range for each on how much human interaction is needed for them two work. Weak A.I. is created to do a specific task, like voice activated assistants, such Siri, Cortana, Alexa. Those programs are able to answer questions or follow a command but can't work without human interaction. Every time you google or use other search engines your question or whatever is written is run through an algorithm to get you the best related searches for it. As technology advances robots will someday get a true mind of their own, but for now they are programmed to be able to do things like deliver food, hover or auto correct flight, or find packages and move around warehouses. 
 
 Examples of weak A.I
 -Voice Assistant(Sir, Alexa)
