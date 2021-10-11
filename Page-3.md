@@ -1,4 +1,4 @@
-# AI Influence on Social Media
+# Artificial Intelligence Influence on Social Media
 
 Social media is an area where Artificial Intelligence (AI) prospers. The fact is, AI exists to improve our lives and free up time and resources for tasks that normally require a lot of effort from humans. In the modern world where social media is a huge influence on people's daily lives, most of us rely on AI technology because it makes it easier for users to locate and communicate with friends and business associates. Also, it can facilitate the sharing of information, thoughts, and ideas and give users quick access to content. That includes their own personal information, photos, documents, and content from news feeds. Let's take a look at some examples of social media platforms and how AI technology affects its users.
 
