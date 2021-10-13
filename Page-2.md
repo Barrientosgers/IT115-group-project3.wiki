@@ -1,6 +1,6 @@
 # Artificial Intelligence vs. Human Intelligence 
 
-  ![](https://static.wikia.nocookie.net/arrow-france/images/7/71/Gideon_S4E06.gif/revision/latest?cb=20181130040403&path-prefix=fr)
+# <p align="center">![](https://static.wikia.nocookie.net/arrow-france/images/7/71/Gideon_S4E06.gif/revision/latest?cb=20181130040403&path-prefix=fr)
 
  We've seen Artificial intelligence in futuristic movies and read about its advancement possibilities, from Wall-E to R2d2,  but in what ways is it affecting us now? Will the advancement in Artificial Intelligence mean a decrease in Human Intelligence? And while both grow exponentially, is it surpassing us now? My theory is yes! While it complements us now, I believe that it will have dire ramifications on the average person's ability to store data. Studies show that this new age of technology has brought on digital dementia. Digital Dementia is the overuse of technology resulting in the break down of cognitive abilities. Digital Dementia is being called the “Modern-Day Health Epidemic,” with signs of short-term memory loss in adolescence. As of right now, most studies are only showing risks in how we engage with technology what's funny is that the overuse of technology can cause health risks and it will be the use of AI that discovers what your health risks are. 
 
