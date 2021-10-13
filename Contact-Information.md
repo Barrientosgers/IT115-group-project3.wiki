@@ -4,7 +4,7 @@
 2. Semhar Gezai https://github.com/SemharGezai
 3. Jeremy Xaynakham https://www.linkedin.com/in/jeremy-xaynakham/; https://github.com/Jeremyxaynakham
 4. Gerson Barrientos - https://tinyurl.com/gErson62-LinkedIn; https://github.com/Barrientosgers
-5. Author 5 contact info links to LinkedIn & Github
+5. Ellery Sarquilla https://www.linkedin.com/in/ellery-sarquilla-b21164194/; https://github.com/ellerymay
 
 [Table of Contents](https://github.com/Barrientosgers/wiki-test1/wiki/Table-of-Contents)
 
