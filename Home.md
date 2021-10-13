@@ -6,4 +6,6 @@
 
 -- Page 4 one-sentence summary: AI and diversity are important because it ensures inclusion and prevents biased built system.
 
+-- Page 5 one-sentence summary: AI-driven product recommendations highlight what customers love the most. 
+
 [Table of Contents](https://github.com/Barrientosgers/wiki-test1/wiki/Table-of-Contents)
