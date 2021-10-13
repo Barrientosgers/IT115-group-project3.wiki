@@ -24,8 +24,8 @@
 
 ## page 5 subject
 
-* resource 8 link
-* resource 9 link
+* [resource 8 link] (https://outsideinsight.com/insights/how-ai-helps-spotify-win-in-the-music-streaming-world/)
+* [resource 9 link] (https://www.mygreatlearning.com/blog/3-machine-learning-models-spotify-uses-to-recommend-music-youll-like/)
 
 [Table of Contents](https://github.com/Barrientosgers/wiki-test1/wiki/Table-of-Contents)
 
