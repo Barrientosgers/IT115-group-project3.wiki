@@ -4,7 +4,7 @@
 
    Both AI and HI use experiences to adapt, but AI through machine learning has proven to process this data faster to fit our needs. AI doesn't have the same fear that limits its learning as Humans do, the only thing holding it back is common sense based on knowledge learned before instruction. With tests like the "Turing test," AI is proving that it’s not long before they acquire all human-based functions. According to an article, the first successful AI program to run in the U.S was a checkers program created by Christopher Strachey in 1951. The second was Arthur Samuel in 1956. The machine was trained to learn like those in combat, studying its opponent's moves and understanding why they fail to better its chances in the next attempt. 
 
-[[https://i.postimg.cc/MHYypmCS/Screen-Shot-2021-10-13-at-3-51-40-PM.png]]
+[[https://i.postimg.cc/9Qky0Mnr/Screen-Shot-2021-10-13-at-3-51-40-PM.png]]
 
    Humans memorize to learn but when they are introduced to new data their older memories fade. Machines however with the right amount of storage can memorize all the data it has been introduced to depending on the program used. When humans transfer knowledge, they aren't able to transfer experiences. A human's absorption of new knowledge completely depends on them as an individual and their learning style.  In the past, technology only surpassed human speed but now AI is also surpassing human cognitive capabilities. AI is the fourth industrial revolution over 200 years. Its advancement will cause technological unemployment. Some jobs are made easier like electronic spreadsheets made work easier for data analyzers without obliterating their jobs but blue-collar workers, face the risk of complete erasure of their purpose in the workplace. 
          
