@@ -8,8 +8,11 @@
 * [resource link](https://www.linkedin.com/pulse/what-weak-narrow-ai-here-8-practical-examples-bernard-marr/)
 ## page 2 subject
 
-* resource 3 link
-* resource 4 link
+* [resource link](https://www.datasciencecentral.com/profiles/blogs/human-learning-and-machine-learning-how-they-differ) 
+* [resource link](https://www.researchgate.net/profile/Bahman-Zohuri/publication/341186285_Artificial_Intelligence_Versus_Human_Intelligence_A_New_Technological_Race/links/5ebfa8fd458515626caca8af/Artificial-Intelligence-Versus-Human-Intelligence-A-New-Technological-Race.pdf) 
+* [resource link](https://www.igi-global.com/article/artificial-intelligence-machine-learning-automation-robotics-future-of-work-and-future-of-humanity/230295)
+* [resource link](https://www.science.org/content/article/how-researchers-are-teaching-ai-learn-child)
+* [resource link](https://www.nicva.org/sites/default/files/d7content/attachments-articles/the_impact_of_the_4th_industrial_revolution_on_jobs_and_the_sector.pdf)
 
 ## page 3 Artificial Intelligence Influence on Social Media
 
