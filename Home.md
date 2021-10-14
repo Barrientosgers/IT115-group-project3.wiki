@@ -2,6 +2,7 @@
 
 ### Below is a brief summary of our subject
 
+
 -- Page 2 one-sentence summary: AI advancements could be the end of Human Intelligence as we know it today. 
 
 -- Page 3 one-sentence summary: AI is an important part of social media efficiency by improving the lives of the users and the platforms themselves.
