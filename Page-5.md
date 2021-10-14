@@ -1,6 +1,6 @@
 # Artificial Intelligence Spotify Recommendation 
 
-<img width="295" alt="Capture" src="https://user-images.githubusercontent.com/84702968/137356694-d403592c-f991-48c2-ab0e-3bd5fcd90c75.PNG">
+# <p align="center"><img width="295" alt="Capture" src="https://user-images.githubusercontent.com/84702968/137356694-d403592c-f991-48c2-ab0e-3bd5fcd90c75.PNG">
 
 Every Monday morning, Spotify users receive 30 songs from Spotify's discover weekly. They have found the key ingredient for a personalized playlist through their 75 million Spotify users. With that many users, they look at created playlists by users. Spotify considers all playlists from professionally curated playlists like RapCaviar to your cousin Jason's summer beach jams. The playlist that has more followers attempts to fill in the blank and with those with similar tastes. Spotify notices two of your most played songs tend to appear on those playlists, it will then suggest new songs to you that you haven’t heard before. Spotify uses three forms of recommendation models to power discover weekly and those are collaborative modeling, natural language processing, and convolutional neural networks. 
 
