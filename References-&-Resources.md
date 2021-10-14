@@ -19,6 +19,7 @@
 * [resource link](https://insights.daffodilsw.com/blog/how-instagram-uses-ai-to-enhance-the-user-experience)
 * [resource link](https://socialmediaexplorer.com/content-sections/news-and-noise/the-impact-of-artificial-intelligence-on-social-media/)
 * [resource link](https://www.adzooma.com/blog/how-artificial-intelligence-influences-social-media/)
+* [resource link](https://www.forbes.com/sites/forbestechcouncil/2017/08/17/13-pros-and-cons-of-integrating-ai-for-social-media-scrubbing/?sh=49249d9d19ce)
 
 ## page 4: Artificial Intelligence and Diversity
 
