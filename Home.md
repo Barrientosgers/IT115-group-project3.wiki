@@ -10,4 +10,6 @@
 
 -- Page 5 one-sentence summary: AI-driven product recommendations highlight what customers love the most. 
 
+![AI](https://i.postimg.cc/rF76qN4W/1568971373.png)
+
 [Table of Contents](https://github.com/Barrientosgers/wiki-test1/wiki/Table-of-Contents)
