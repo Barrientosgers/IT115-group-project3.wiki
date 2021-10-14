@@ -10,7 +10,7 @@ Today, my group will present a deep understanding of AI and why you should reall
 
 *  AI and Diversity: AI and diversity are important because it ensures inclusion and prevents biased built system.
 
-*  AI and Music/Marketing AI-driven product recommendations highlight what customers love the most. 
+*  AI and Spotify Recomendation AI-driven product recommendations highlight what customers love the most. 
 
 ![AI](https://i.postimg.cc/rF76qN4W/1568971373.png)
 
