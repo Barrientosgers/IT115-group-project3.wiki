@@ -4,7 +4,7 @@
 
 Today, my group will present a deep understanding of AI and why you should really care. Therefore, we will present the following points:
 
-* AI vs. Human Intelligence: AI advancements could be the end of Human Intelligence as we know it today. 
+* AI vs. Human Intelligence: AI will offer new possibilities, but its advancements could mean that it soon won't require human control. 
 
 *  AI and Social Media: AI is an important part of social media efficiency by improving the lives of the users and the platforms themselves.
 
